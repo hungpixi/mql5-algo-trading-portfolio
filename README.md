@@ -1,52 +1,51 @@
-# 🚀 MQL5 Algo Trading Portfolio
-**Tác giả:** Phạm Phú Nguyễn Hưng (`hungpixi`)  
-**Liên hệ / Dịch vụ:** [Comarai Agency](https://comarai.com) | **Zalo:** [0834422439](https://zalo.me/0834422439)
+# 🚀 MQL5 Quantitative & Algo Trading Portfolio
+**Author:** Phạm Phú Nguyễn Hưng (`hungpixi`)  
+**Email:** [hungphamphunguyen@gmail.com](mailto:hungphamphunguyen@gmail.com)
 
-Chào mừng bạn đến với **MQL5 Algo Trading Portfolio**! Đây là bộ sưu tập hơn 40+ hệ thống Giao dịch Khép kín (Expert Advisors / Trading Bots) được phát triển độc lập, nhắm tối đa hoá năng lực sinh lời tự động và quản trị rủi ro trên nền tảng MetaTrader 5 (MT5).
-
----
-
-## 🎯 Triết Lý Giao Dịch & Lập Trình
-Khác với các hệ thống Bot đại trà sử dụng chỉ báo "đóng cặn" và lag như EMA, RSI nguyên thủy, các hệ thống tại đây tập trung vào 2 triết lý cốt lõi:
-1. **Zero-Lag Market Structure (Cấu trúc thị trường):** Đọc nến trần, đọc Cấu trúc Swing High/Low chuẩn Smart Money Concepts (SMC) & ICT để tìm thanh khoản (Liquidity).
-2. **Dynamic Risk Control (Quản trị vốn tĩnh/động):** Lưới DCA không thụ động. Bot tự nhận diện nhịp Rút râu, Bắt dao rơi để thu/dãn các bước lệnh linh hoạt nhằm gồng lỗ chủ động và thoát lệnh sớm nhất.
+Welcome to my **MQL5 Algo Trading Portfolio**—a comprehensive collection of 40+ Expert Advisors (EAs), custom indicators, and quantitative tools developed to maximize automated profitability and enforce strict risk management natively on MetaTrader 5.
 
 ---
 
-## 📂 Danh Mục Hệ Thống (Mới Nhất)
+## 🎯 Engineering & Trading Philosophy
+Rather than relying on primitive, lagging indicators (e.g., built-in EMAs or RSIs), my systems are engineered around two core principles:
 
-### 1. 🌟 The SMC & ICT Collection (Dòng Bot Tư Duy Rút Cốt)
-Tập hợp các siêu Bot giao dịch dựa trên khái niệm dòng tiền thông minh.
-- **`ICT_SystemEA_v2 / v3`**: Đánh Order Block, giao dịch thuận xu hướng cấu trúc.
-- **`ICT_SSL_PremiumDiscount`**: Lùng sục vùng thanh khoản Sell-Side Liquidity (SSL) tại khu vực Discount để quăng lưới an toàn.
-- **`BTC_SMC_RL`**: Giao hợp giữa lý thuyết SMC của ICT và mô hình máy học tăng cường (Reinforcement Learning - RL) chuyên biệt dành cho Crypto (BTC).
-
-### 2. ⚔️ Quái Vật Nhồi Lệnh - The IchiDCA Family
-Nhánh sản phẩm mạnh nhất về Grinding (Cày Lot) và vượt các bài quỹ Prop Firm siêu nhỏ.
-- **`IchiDCA_Simple / V3`**: Giao dịch quét mây Ichimoku Kinko Hyo, thả lưới DCA động không dùng Stoploss để bù Margin tĩnh.
-- **`IchiDCA_CCBSN (Cần Cù Bù Siêng Năng)`**: Biến thể chuyên cày Lot/Com, nã khối lượng siêu lớn trên biên độ ngắn. Có tích hợp Machine Learning (`_ML_`) để đoán độ lệch chuẩn.
-- **`IchiDCA_CCBSN_PropFirm (Audit/Fixed)`**: Bản đóng gói cực biên dành cho các kỳ thi cấp vốn (Prop Firm) với Drawdown cứng khắc nghiệt (VD: 5%), cài StopOut cứng để không vi phạm luật quỹ.
-
-### 3. ⚙️ Bán Tự Động & Tiện Ích (Semi-Auto & Manual Grinders)
-Công cụ "lái bằng tay" cho các Trader thủ công nhưng cần AI quản trị nhồi lệnh.
-- **`ManualDCABot`**: Bảng điều khiển (Dashboard) UI tích hợp ngay trên Chart - Bấm Buy/Sell, Bot sẽ tự lo khâu Nhồi Lệnh phụ, tự ngắt lệnh xa bờ, đọc Cấu Trúc thị trường Time-Real.
-- **`bandontulam / BanDon_VIP`**: Bot bán tự động chuyên biệt giúp rải lưới lệnh "Bán Đơn", gỡ lệnh câm nhanh chóng.
-- **`SemiAuto_IchiDCA`**: Lái DCA kết hợp đám mây Ichimoku trên Dashboard.
-
-### 4. 💰 Đặc Nhiệm Chuyên Biệt (Specialized Assets)
-- **`GOLD SCALPER by Zer (v1.0 & v2)`**: Quái thú đánh đêm (Asian Session) với khung giá vàng dao động siêu thanh.
-- **`WaveCatcher_EA`**: Thuật toán bắt chân sóng khi thị trường cạn cung (Exhaustion point).
-- **`BTC_Pullback_EA`**: Hệ thống cày chênh lệch giá (Pullback) đặc thù riêng cho Spread khổng lồ của Bitcoin.
+1. **Zero-Lag Market Structure:** Algorithms that dynamically parse raw price action, swing structures, and liquidity pools based on Smart Money Concepts (SMC) and ICT frameworks.
+2. **Dynamic Risk Control:** Autonomous risk management systems that process "dynamic averaging" instead of passive grids, enabling the algorithms to actively limit exposure during sudden drawdowns and strictly respect Prop Firm limits.
 
 ---
 
-## 🤝 Bạn muốn xây dựng Bot/Tool tương tự?
+## 📂 Portfolio Highlights
 
-> **Bạn cần tự động hóa một ý tưởng giao dịch? Khách hàng của bạn cần một EA độc quyền?**  
-> 👉 Chúng tôi đã làm! ✅
+### 1. 🌟 The SMC & ICT Collection (Institution-Grade Logic)
+Systems built on decoding institutional order flow and liquidity dynamics.
+- **`ICT_SystemEA_v2 / v3`**: Automated execution based on validated Order Blocks and structural trend alignment.
+- **`ICT_SSL_PremiumDiscount`**: Hunts for Sell-Side Liquidity (SSL) strictly within algorithmic "Discount" zones to build safe entry models.
+- **`BTC_SMC_RL`**: A hybrid architecture bridging Python Reinforcement Learning (PPO) with MT5 execution specifically optimized for Crypto (BTC) volatility characteristics.
 
-Đừng lãng phí thời gian tự code và dập lỗi chia Margin hay kẹt thanh khoản. Giao trọng trách đó cho **Comarai Agency**. Chúng tôi sẽ lập trình chiến lược của bạn thành AI 24/7.
-* Đặt lịch Demo & Tư vấn tại: [https://comarai.com](https://comarai.com)
-* Email trực tiếp: [hungphamphunguyen@gmail.com](mailto:hungphamphunguyen@gmail.com)
+### 2. ⚔️ High-Frequency & Prop-Firm Grinders (The IchiDCA Family)
+Architectures built aggressively for high-probability averaging while surviving strict Prop Firm drawdown rules.
+- **`IchiDCA_Simple / V3`**: Ichimoku Kinko Hyo cloud traversal combined with a dynamic margin injection system logic.
+- **`IchiDCA_CCBSN`**: High-frequency lot grinding. Features Python Machine Learning integration (`_ML_`) to predict standard deviation expansions.
+- **`IchiDCA_CCBSN_PropFirm`**: Hard-forked for Top-Tier Prop Firm evaluations. Enforces strict daily drawdowns (e.g., 5%) with hard StopOut loops to prevent account violations.
 
-**"Sức người là hữu hạn. Lãi suất kép là vô hạn. Hãy để Code làm việc thay bạn."** — *hungpixi*
+### 3. ⚙️ Semi-Auto Dashboards & GUI Execution
+Custom on-chart UI dashboards that grant manual traders access to AI-managed execution pipelines.
+- **`ManualDCABot`**: An interactive on-chart graphical panel. Traders issue manual Buy/Sell commands, while the EA asynchronously handles multi-tier averaging, trailing stops, and remote drawdown management.
+- **`BanDon_VIP`**: Specialized systematic grid-unloading scripts designed to strategically break down and exit deeply underwater "dead" positions.
+- **`SemiAuto_IchiDCA`**: Ichimoku-guided semi-autonomy executed entirely via the dashboard UI elements.
+
+### 4. 💰 Specialized Assets & Indicators
+- **`GOLD SCALPER by Zer (v1.0 & v2)`**: Asian-session scalping logic dialed in for XAUUSD's specific micro-volatility during illiquid hours.
+- **`WaveCatcher_EA`**: Algorithm that detects multi-timeframe volume exhaustion points to catch trend reversals.
+- **`BTC_Pullback_EA`**: Tailored specifically to exploit the massive spreads and flash pullbacks inherent in crypto data feeds.
+
+---
+
+## 🛠 Advanced System Capabilities
+Beyond standalone `.mq5` files, my core competency lies in bridging the gap between Data Science, systems automation, and MetaTrader:
+- **Headless Pipeline Optimization:** (`ex5-backtest`) Using PowerShell and CLI configurations to run massive parallel backtests, compiling without GUI, and ranking 70+ EAs autonomously.
+- **Binary Reverse Engineering:** (`hcc-reader`) Python tools built from scratch to parse raw MT5 `.hcc/.hc` binary tick files directly into NumPy arrays for machine learning ingestion.
+- **Machine Learning Integration:** Linking external ML models (`XGBoost`, `DeepSeek`) into algorithmic wrappers, piping Webhooks/Sockets straight to MT5 for sub-second execution.
+
+---
+*"Human execution is bounded by emotion and stamina. Scalable leverage is written in code."*
